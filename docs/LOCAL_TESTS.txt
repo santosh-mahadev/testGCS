@@ -1,0 +1,8 @@
+Local verification, 28 December 2026
+g++ 14.2.0 with -std=c++20 -Wall -Wextra -Wpedantic -Werror and libcurl.
+PASS: coordinate handling, XYZ URL expansion, offline-only isolation, cache persistence,
+missing coverage, provider isolation, license/no-store gates, invalid input/network failure.
+Demo run 1: ONLINE -> CACHED after restart, missing coverage, 1 synthetic transport call.
+Demo run 2: CACHED -> CACHED after restart, missing coverage, 0 synthetic transport calls.
+No live imagery fetched; no API key or Google-specific adapter included.
+Qt Widgets viewer and CMake build untested (toolchain absent).

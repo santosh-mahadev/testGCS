@@ -1,0 +1,8 @@
+/build/
+/cache/
+/tiles/
+*.tile
+*.tmp-*
+.env
+.env.*
+CMakeUserPresets.json
